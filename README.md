@@ -66,3 +66,4 @@ Open the Results node in the Study panel, double-click Fill Time, and use the le
 Autodesk and Moldflow are trademarks of Autodesk, Inc. This page is an independent quick-start reference for Autodesk Moldflow Adviser 2026 and is not affiliated with or endorsed by Autodesk.
 
 <!-- m:886d992190 -->
+
